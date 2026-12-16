@@ -13,6 +13,7 @@ function Skill() {
     "CSS",
     "Git & Github",
     "Postman",
+    "Linux",
     "Docker",
     "Kafka",
     "radis",
